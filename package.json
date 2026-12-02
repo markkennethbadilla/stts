@@ -66,7 +66,7 @@
     "vitest": "5.0.3"
   },
   "overrides": {
-    "tar": "7.5.24",
+    "tar": "8.0.2",
     "minimatch": "11.0.9"
   }
 }
